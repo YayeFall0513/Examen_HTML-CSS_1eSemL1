@@ -1,0 +1,123 @@
+body {
+	background-image: url(IMGBRO1.jpg);
+	background-repeat: no-repeat;
+	background-size: contain;
+	/* background-color: gainsboro; */
+
+	.btn {
+		width: 170px;
+		height: 60px;
+		border-radius: 50px;
+		background-image: linear-gradient(135deg, #92dffe 0%, #2868df 100%);
+		box-shadow: 0 20px 30px -6px rgba(238, 103, 97, 0.5);
+		outline: none;
+		cursor: pointer;
+		border: none;
+		font-size: 24px;
+		color: white;
+	}
+
+	.btn:hover {
+		transform: translateY(3px);
+		box-shadow: none;
+	}
+
+	.btn:active {
+		opacity: 0.5;
+	}
+}
+
+.imagegenoc {
+	margin-top: -100px;
+	display: flex;
+	width: 300px;
+	height: 300px;
+
+}
+
+.centre {
+	background-color: rgba(0, 0, 0, 0.5);
+	border-radius: 15px;
+
+}
+
+.haut {
+	width: 100%;
+	min-height: 30vh;
+	/* overflow: hidden; */
+
+}
+
+.entete {
+	display: flex;
+	justify-content: space-around;
+	height: 80;
+	line-height: 80px;
+	position: fixed;
+	margin-top: -2 00px;
+	margin-left: 0px;
+}
+
+.menu {
+	display: flex;
+	margin-left: 100px;
+}
+
+.menu a {
+	color: blue;
+	text-align: center;
+}
+
+.menu li {
+	margin-left: 35px;
+	color: #060892;
+}
+
+.menu li a:hover {
+	font-size: 20px;
+	color: white;
+	text-transform: capitalize;
+}
+
+.nosreseaux {
+	color: #080ce9;
+	margin-left: 50px;
+	margin-top: 0px;
+}
+
+.nosreseaux a {
+	color: #080ce9;
+}
+
+.videotaille {
+	width: 500px;
+	height: 1200px;
+}
+
+.const {
+	margin-top: 70px;
+}
+
+.centreH2 {
+	text-align: center;
+	font-size: 70px;
+	margin-top: 100px;
+}
+
+.video {
+	width: 100%;
+}
+
+.video>video {
+	width: 30%;
+	height: 30%;
+	padding: 10px;
+}
+
+.image {
+	text-align: center;
+}
+
+.IMG3{
+	width: 100%;
+}

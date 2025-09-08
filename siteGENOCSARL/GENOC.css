@@ -1,0 +1,213 @@
+
+body{
+	background-repeat: no-repeat;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%);
+	background-repeat: no-repeat;
+		background-image: url('immeuble.jpg');
+		background-size: cover;
+		transition: all 0.3s ease-in-out;
+		font-family: "Dosis", sans-serif;
+		font-size: 20px;
+	   
+	  
+	  .btn {
+		width: 100px;
+		height: 30px;
+		margin-left: 10px;
+		border-radius: 50px;
+		background-image: linear-gradient(135deg, #92dffe 0%, #2868df 100%);
+		box-shadow: 0 20px 30px -6px rgba(238, 103, 97, 0.5);
+		outline: none;
+		cursor: pointer;
+		border: none;
+		color: white;
+	  }
+	  
+	  .btn:hover {
+		transform: translateY(3px);
+		box-shadow: none;
+	  }
+	  
+	  .btn:active {
+		opacity: 0.5;
+	  }
+}
+
+.imagegenoc{
+    margin-top:-120px;
+    margin-left: -50px;
+	display: flex;
+	width: 300px;
+	height: 300px;
+	
+}
+.centre{
+	background-color: rgba(0,0,0,0.5);
+	border-radius: 15px;
+	
+}
+.haut{
+	width:100%;
+	min-height:30vh;
+	/* overflow: hidden; */
+	
+}
+
+.entete{
+	display:flex;
+	justify-content:space-around;
+	height:80;
+	line-height:80px;
+    position: fixed;
+	margin-top: -2 00px;
+	margin-left: 0px;
+}
+
+.menu{
+	display:flex;
+}
+
+.menu a{
+	color:blue;
+	text-align: center;
+}
+.menu li{
+	margin-left: 35px;
+	color:#060892;
+}
+
+.menu li a:hover{
+	font-size:20px;
+	color:white;
+	text-transform:capitalize;
+}
+
+.nosreseaux{
+	color:#080ce9;
+	margin-left:150px;
+	margin-top: 17px;
+}
+
+.nosreseaux a{
+	color: #080ce9;
+}
+
+h1 span{
+	color:#0c69f5;
+}
+
+.centre{
+	text-align: center;
+	color: rgb(236, 241, 241);
+}
+
+.desc{
+	margin-top: 400px;
+}
+
+.texth3{
+	margin-top: 150px;
+	color: #0c69f5;
+}
+
+
+.slider-container{
+	max-width: 1040px;
+	position: relative;
+	margin: auto;
+	max-height: 1080px;
+	height: 100%;
+	/* overflow: hidden; */
+}
+
+.menu2{
+	position: absolute;
+	left: 0;
+	z-index: 11;
+	width: 100%;
+	bottom: 0;
+	text-align: center;
+}
+
+.menu2 label:hover{
+	cursor: pointer;
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	background: #ccc;
+	border-radius: 50px;
+	margin: 0 0.2em 1em;
+}
+
+.menu2 label:hover,.menu2 label:focus{
+	background: #1c87c9;
+}
+
+.slide-input{
+	opacity: 1;
+	color: red;
+	width: 100px;
+	height: 100px;
+}
+.imageSlides{
+	max-width: 1500px;
+	width: 700px;
+	height: 700px;
+	display: flex;
+	display: inline-block;
+	background-image: url('BAT.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	margin-left: 190px;
+}
+/* .slideImg{
+	width: 700px;
+	height: 700px;
+	display: inline-block;
+	background-image: url('BAT.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+}  */
+@keyframes slide-in {
+	0% {
+	  transform: translateX(0); 
+	  background-image: url('BAT.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	text-align: center;
+	}
+	25%{
+		/* transform: translateX(-100%); */
+	  background-image: url('CONSTRUCTIONREVE.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	text-align: center;
+	}
+	50%{
+		/* transform: translateX(-100%); */
+	  background-image: url('INF.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	}
+	75%{
+		/* transform: translateX(-100%); */
+	  background-image: url('LEGENDE.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	}
+  }
+
+  .imageSlides {
+	animation: slide-in 15s infinite;
+}
+
+/* 
+
+
+[id^="slideImg"] :checked + .slideImg{
+	left: 0;
+	z-index: 100;
+	transition: left 0.65s ease-out;
+	
+} */
+
